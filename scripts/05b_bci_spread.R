@@ -1,5 +1,4 @@
-setwd("C:/Users/mdur057/OneDrive - The University of Auckland/Documents/Thesis writting/Photogrametry")
-SRW <- read.csv("SRW_data_BC.csv")
+SRW <- read.csv("data/SRW_data_BC.csv")
 SRW$Rep.class[SRW$Rep.class == "Lactating"] <- "Cow"
 wm <- seq(5, 85, 5); wa <- seq(5, 95, 5)
 for (w in wa) SRW[[paste0("rel", w)]] <- SRW[[paste0("Width.", w, ".proc.m")]] / SRW$Total.length.m
